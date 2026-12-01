@@ -54,7 +54,6 @@ mousepad
 lightdm
 lightdm-gtk-greeter
 plymouth
-arc-gtk-theme
 papirus-icon-theme
 noto-fonts
 ttf-dejavu
@@ -247,7 +246,7 @@ cat > $XF/xfconf/xfce-perchannel-xml/xsettings.xml <<'EOF'
 <?xml version="1.0" encoding="UTF-8"?>
 <channel name="xsettings" version="1.0">
   <property name="Net" type="empty">
-    <property name="ThemeName" type="string" value="Arc-Dark"/>
+    <property name="ThemeName" type="string" value="Adwaita-dark"/>
     <property name="IconThemeName" type="string" value="Papirus-Dark"/>
   </property>
   <property name="Gtk" type="empty">
@@ -260,7 +259,7 @@ cat > $XF/xfconf/xfce-perchannel-xml/xfwm4.xml <<'EOF'
 <?xml version="1.0" encoding="UTF-8"?>
 <channel name="xfwm4" version="1.0">
   <property name="general" type="empty">
-    <property name="theme" type="string" value="Arc-Dark"/>
+    <property name="theme" type="string" value="Default"/>
     <property name="button_layout" type="string" value="|HMC"/>
     <property name="title_alignment" type="string" value="left"/>
     <property name="use_compositing" type="bool" value="true"/>
